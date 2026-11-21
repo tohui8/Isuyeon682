@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이수연 (@isuyeon682) — 추천 도서 &amp; 채널</title>
+<meta name="description" content="매일 삶의 밀도를 높이는 인사이트 & 추천 도서. 이수연(@isuyeon682)의 링크 모음.">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="이수연 (@isuyeon682) — 추천 도서 &amp; 채널">
+<meta property="og:description" content="매일 삶의 밀도를 높이는 인사이트 & 추천 도서">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF6EF;
+    --bg-2:#F3EBDF;
+    --card:#FFFFFF;
+    --card-hover:#FFFDFA;
+    --ink:#211C16;
+    --ink-soft:#4A4238;
+    --muted:#8A7F70;
+    --line:rgba(60,42,24,.10);
+    --line-strong:rgba(60,42,24,.18);
+    --accent:#B9612F;
+    --accent-soft:rgba(185,97,47,.10);
+    --shadow:0 1px 2px rgba(48,32,18,.04), 0 8px 24px -16px rgba(48,32,18,.28);
+    --shadow-hover:0 1px 2px rgba(48,32,18,.05), 0 14px 30px -16px rgba(48,32,18,.35);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110E;
+      --bg-2:#1A1612;
+      --card:#1D1915;
+      --card-hover:#221D18;
+      --ink:#F4EDE3;
+      --ink-soft:#D8CDBF;
+      --muted:#9C9082;
+      --line:rgba(255,235,210,.10);
+      --line-strong:rgba(255,235,210,.18);
+      --accent:#E2A472;
+      --accent-soft:rgba(226,164,114,.12);
+      --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px -18px rgba(0,0,0,.8);
+      --shadow-hover:0 1px 2px rgba(0,0,0,.35), 0 16px 34px -18px rgba(0,0,0,.9);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    min-height:100dvh;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background:
+      radial-gradient(120% 60% at 50% 0%, var(--bg-2) 0%, rgba(0,0,0,0) 62%),
+      radial-gradient(90% 50% at 100% 100%, var(--accent-soft) 0%, rgba(0,0,0,0) 70%);
+    pointer-events:none;
+  }
+
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    padding:calc(40px + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom));
+  }
+
+  /* ---------- profile ---------- */
+  .profile{text-align:center;margin-bottom:34px}
+  .avatar{
+    width:88px;height:88px;margin:0 auto 16px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(160deg,#F0DFC9 0%,#E4C9A8 55%,#D9B48C 100%);
+    color:#5A3B23;
+    font-family:"Noto Serif KR",'Nanum Myeongjo',ui-serif,Georgia,serif;
+    font-size:34px;font-weight:600;
+    letter-spacing:-0.02em;
+    box-shadow:0 10px 24px -14px rgba(90,59,35,.55), inset 0 1px 0 rgba(255,255,255,.55);
+    border:1px solid rgba(90,59,35,.10);
+    user-select:none;
+  }
+  @media (prefers-color-scheme: dark){
+    .avatar{background:linear-gradient(160deg,#3A2E22 0%,#4A3A2A 55%,#5B4632 100%);color:#F0DFC9;border-color:rgba(240,223,201,.14)}
+  }
+  .name{
+    margin:0 0 6px;
+    font-family:"Noto Serif KR",'Nanum Myeongjo',ui-serif,Georgia,serif;
+    font-size:24px;font-weight:600;letter-spacing:-0.02em;line-height:1.25;
+  }
+  .handle{
+    display:inline-block;
+    font-size:13px;color:var(--muted);
+    letter-spacing:.02em;
+    margin-bottom:14px;
+    text-decoration:none;
+  }
+  .handle:hover{color:var(--accent)}
+  .tagline{
+    margin:0 auto;
+    max-width:19em;
+    font-size:14.5px;
+    color:var(--ink-soft);
+    line-height:1.7;
+    word-break:keep-all;
+  }
+  .tagline .rule{
+    display:block;width:28px;height:1px;
+    background:var(--line-strong);
+    margin:0 auto 14px;
+  }
+
+  /* ---------- sections ---------- */
+  .section{margin-top:30px}
+  .section-head{
+    display:flex;align-items:baseline;gap:10px;
+    margin:0 4px 12px;
+  }
+  .eyebrow{
+    font-size:10.5px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);
+  }
+  .section-title{
+    margin:0;
+    font-family:"Noto Serif KR",'Nanum Myeongjo',ui-serif,Georgia,serif;
+    font-size:15px;font-weight:600;letter-spacing:-0.01em;
+    color:var(--ink);
+  }
+  .section-head .line{
+    flex:1;height:1px;background:var(--line);
+    margin-left:2px;
+  }
+
+  .list{display:flex;flex-direction:column;gap:9px;margin:0;padding:0;list-style:none}
+
+  /* ---------- cards ---------- */
+  .card{
+    position:relative;
+    display:flex;align-items:center;gap:14px;
+    padding:15px 16px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    text-decoration:none;
+    color:inherit;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease, background-color .18s ease;
+    -webkit-tap-highlight-color:transparent;
+    overflow:hidden;
+  }
+  .card:hover,.card:focus-visible{
+    background:var(--card-hover);
+    border-color:var(--line-strong);
+    box-shadow:var(--shadow-hover);
+    transform:translateY(-1px);
+    outline:none;
+  }
+  .card:active{transform:translateY(0) scale(.995)}
+
+  .idx{
+    flex:0 0 auto;
+    width:26px;
+    font-family:"Noto Serif KR",ui-serif,Georgia,serif;
+    font-size:12px;
+    font-variant-numeric:tabular-nums;
+    letter-spacing:.04em;
+    color:var(--muted);
+    text-align:left;
+    padding-top:2px;
+    align-self:flex-start;
+  }
+  .body{flex:1 1 auto;min-width:0}
+  .title{
+    display:block;
+    font-family:"Noto Serif KR",'Nanum Myeongjo',ui-serif,Georgia,serif;
+    font-size:16px;font-weight:600;
+    letter-spacing:-0.015em;
+    line-height:1.4;
+    color:var(--ink);
+    word-break:keep-all;
+  }
+  .meta{
+    display:flex;align-items:center;gap:6px;
+    margin-top:3px;
+    font-size:12px;color:var(--muted);
+    letter-spacing:0;
+  }
+  .meta .dot{width:2px;height:2px;border-radius:50%;background:var(--muted);opacity:.6}
+  .chev{
+    flex:0 0 auto;
+    width:18px;height:18px;
+    color:var(--muted);
+    opacity:.75;
+    transition:transform .18s ease, color .18s ease, opacity .18s ease;
+  }
+  .card:hover .chev,.card:focus-visible .chev{transform:translateX(2px);color:var(--accent);opacity:1}
+
+  /* book cards */
+  .book .body{display:block}
+
+  /* channel cards */
+  .channel .icon{
+    flex:0 0 auto;
+    width:34px;height:34px;
+    border-radius:11px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--accent-soft);
+    color:var(--accent);
+  }
+  .channel .icon svg{width:17px;height:17px}
+  .channel .title{font-family:inherit;font-size:14.5px;font-weight:600;letter-spacing:-0.01em}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:34px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .disclosure{
+    margin:0 auto;
+    max-width:34em;
+    font-size:11px;
+    line-height:1.75;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .sign{
+    margin:16px 0 0;
+    font-family:"Noto Serif KR",ui-serif,Georgia,serif;
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--line-strong);
+    color:var(--muted);
+    opacity:.7;
+  }
+
+  /* entrance */
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .profile,.section,footer{animation:rise .5s cubic-bezier(.22,.61,.36,1) both}
+  .profile{animation-delay:.02s}
+  .section:nth-of-type(1){animation-delay:.08s}
+  .section:nth-of-type(2){animation-delay:.14s}
+  footer{animation-delay:.2s}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important}
+  }
+
+  @media (min-width:520px){
+    .wrap{padding-top:64px}
+    .name{font-size:26px}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+
+    <header class="profile">
+      <div class="avatar" aria-hidden="true">수</div>
+      <h1 class="name">이수연</h1>
+      <a class="handle" href="https://www.instagram.com/isuyeon682" target="_blank" rel="noopener noreferrer">@isuyeon682</a>
+      <p class="tagline"><span class="rule" aria-hidden="true"></span>매일 삶의 밀도를 높이는 인사이트 &amp; 추천 도서</p>
+    </header>
+
+    <section class="section" aria-labelledby="books-title">
+      <div class="section-head">
+        <span class="eyebrow">Books</span>
+        <h2 class="section-title" id="books-title">추천 도서</h2>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+      <ul class="list">
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iPwindB0I8" target="_blank" rel="noopener noreferrer" aria-label="부자의 5가지 철학, 사힐 블룸 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">01</span>
+            <span class="body">
+              <span class="title">부자의 5가지 철학</span>
+              <span class="meta">사힐 블룸<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iNRiVfGths" target="_blank" rel="noopener noreferrer" aria-label="비폭력대화, 마셜 로젠버그 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">02</span>
+            <span class="body">
+              <span class="title">비폭력대화</span>
+              <span class="meta">마셜 로젠버그<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iMcArWqLsW" target="_blank" rel="noopener noreferrer" aria-label="우리는 왜 잠을 자야 할까, 매튜 워커 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">03</span>
+            <span class="body">
+              <span class="title">우리는 왜 잠을 자야 할까</span>
+              <span class="meta">매튜 워커<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iIR8vMmMkC" target="_blank" rel="noopener noreferrer" aria-label="도파민네이션, 애나 렘키 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">04</span>
+            <span class="body">
+              <span class="title">도파민네이션</span>
+              <span class="meta">애나 렘키<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iHc4pXtMOG" target="_blank" rel="noopener noreferrer" aria-label="아주 작은 습관의 힘, 제임스 클리어 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">05</span>
+            <span class="body">
+              <span class="title">아주 작은 습관의 힘</span>
+              <span class="meta">제임스 클리어<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card book" href="https://link.coupang.com/a/iFx3wadmZp" target="_blank" rel="noopener noreferrer" aria-label="렛 뎀 이론, 멜 로빈스 — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">06</span>
+            <span class="body">
+              <span class="title">렛 뎀 이론</span>
+              <span class="meta">멜 로빈스<span class="dot" aria-hidden="true"></span>쿠팡에서 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="channels-title">
+      <div class="section-head">
+        <span class="eyebrow">Channel</span>
+        <h2 class="section-title" id="channels-title">채널 &amp; 블로그</h2>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+      <ul class="list">
+        <li>
+          <a class="card channel" href="https://blog.naver.com/manda0" target="_blank" rel="noopener noreferrer">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H14l6 6v8.5A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5z"/><path d="M14 4v5a1 1 0 0 0 1 1h5"/><path d="M8.5 13h7M8.5 16.5h4.5"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">네이버 블로그</span>
+              <span class="meta">manda0<span class="dot" aria-hidden="true"></span>글 더 읽기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card channel" href="https://www.instagram.com/isuyeon682" target="_blank" rel="noopener noreferrer">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">인스타그램</span>
+              <span class="meta">@isuyeon682<span class="dot" aria-hidden="true"></span>카드뉴스 보기</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p class="disclosure">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="sign">isuyeon682</p>
+    </footer>
+
+  </main>
+</body>
+</html>
