@@ -1,11 +1,11 @@
 #!/bin/sh
-# Deploy the @isuyeon682 link page to https://tohui8.github.io/isuyeon682/
-# Run after the empty public repo `tohui8/isuyeon682` exists.
+# Deploy the @isuyeon682 link page to https://tohui8.github.io/Isuyeon682/
+# Repo: https://github.com/tohui8/Isuyeon682 (empty public repo, default branch main)
 set -e
 cd "$(dirname "$0")"
 
-REPO="tohui8/isuyeon682"
-URL="https://tohui8.github.io/isuyeon682/"
+REPO="tohui8/Isuyeon682"
+URL="https://tohui8.github.io/Isuyeon682/"
 
 echo "1) repo check"
 gh api "repos/$REPO" --jq '.full_name + " | private=" + (.private|tostring) + " | default_branch=" + .default_branch'
