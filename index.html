@@ -210,6 +210,18 @@
   }
   .card:hover .chev,.card:focus-visible .chev{transform:translateX(2px);color:var(--accent);opacity:1}
 
+  /* pick card */
+  .pick{
+    background:linear-gradient(160deg, rgba(255,212,59,.22) 0%, rgba(255,212,59,.06) 60%, var(--card) 100%);
+    border-color:rgba(168,85,31,.22);
+  }
+  .pick .idx{
+    width:auto;padding:2px 7px;align-self:center;
+    border-radius:6px;background:var(--accent);color:#fff;
+    font-family:inherit;font-size:10px;font-weight:700;letter-spacing:.08em;
+  }
+  .pick .title{font-size:16.5px}
+
   /* book cards */
   .book .body{display:block}
 
@@ -276,6 +288,26 @@
       <a class="handle" href="https://www.instagram.com/isuyeon682" target="_blank" rel="noopener noreferrer">@isuyeon682</a>
       <p class="tagline"><span class="rule" aria-hidden="true"></span>매일 삶의 밀도를 높이는<br>인사이트 &amp; 추천 도서</p>
     </header>
+
+    <section class="section" aria-labelledby="pick-title">
+      <div class="section-head">
+        <span class="eyebrow">Pick</span>
+        <h2 class="section-title" id="pick-title">이번 주 추천 아이템</h2>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+      <ul class="list">
+        <li>
+          <a class="card pick" href="https://link.coupang.com/a/jeptNnZmvI" target="_blank" rel="noopener noreferrer" aria-label="탐사 3중 단열뽁뽁이 5m — 쿠팡에서 보기">
+            <span class="idx" aria-hidden="true">PICK</span>
+            <span class="body">
+              <span class="title">3중 단열뽁뽁이 5m</span>
+              <span class="meta">창문 1장 5,840원<span class="dot" aria-hidden="true"></span>겨울 난방비 절약</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
 
     <section class="section" aria-labelledby="books-title">
       <div class="section-head">
