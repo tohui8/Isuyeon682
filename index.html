@@ -148,6 +148,16 @@
 
   .list{display:flex;flex-direction:column;gap:9px;margin:0;padding:0;list-style:none}
 
+  /* small print under a section (ad / disclosure notes) */
+  .note{
+    margin:14px 2px 0;
+    font-size:11.5px;
+    line-height:1.7;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .note + .note{margin-top:6px}
+
   /* ---------- cards ---------- */
   .card{
     position:relative;
@@ -327,6 +337,66 @@
           </a>
         </li>
       </ul>
+    </section>
+
+    <section class="section" aria-labelledby="offer-title">
+      <div class="section-head">
+        <span class="eyebrow">Offer</span>
+        <h2 class="section-title" id="offer-title">지금 확인할 생활·비즈니스 혜택</h2>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+      <ul class="list">
+        <li>
+          <a class="card channel" href="https://kerion.info/t7rb4w3y5f" target="_blank" rel="noopener noreferrer" aria-label="시력교정 무료 검진·할인 혜택 확인하기">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">시력교정 무료 검진·할인 혜택</span>
+              <span class="meta">검진비 0원<span class="dot" aria-hidden="true"></span>20~40세 대상</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card channel" href="https://kerion.info/t8hhbz4l3s" target="_blank" rel="noopener noreferrer" aria-label="스파크플러스 공유오피스 안내 확인하기">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V6.5A1.5 1.5 0 0 1 5.5 5h7A1.5 1.5 0 0 1 14 6.5V20"/><path d="M14 10h4.5A1.5 1.5 0 0 1 20 11.5V20"/><path d="M2.5 20h19"/><path d="M7 8.5h4M7 12h4M7 15.5h4M17 13.5v2"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">스파크플러스 공유오피스</span>
+              <span class="meta">전국 41개 지점<span class="dot" aria-hidden="true"></span>20,000명 규모</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card channel" href="https://kerion.info/t8hhbz4edv" target="_blank" rel="noopener noreferrer" aria-label="알바몬 기업회원 무료 가입 안내 확인하기">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A2.5 2.5 0 0 1 11.5 3h1A2.5 2.5 0 0 1 15 5.5V7"/><path d="M3 12h18"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">알바몬 기업회원 무료 가입</span>
+              <span class="meta">공고 무료 등록<span class="dot" aria-hidden="true"></span>알바몬 제트 2만 원 쿠폰</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="card channel" href="https://kerion.info/t8hhbz3jiz" target="_blank" rel="noopener noreferrer" aria-label="폰가비 중고폰 매입 안내 확인하기">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+            </span>
+            <span class="body">
+              <span class="title">폰가비 중고폰 매입</span>
+              <span class="meta">안 쓰는 중고폰<span class="dot" aria-hidden="true"></span>매입 조건 링크에서 확인</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+        </li>
+      </ul>
+      <p class="note">※ 위 링크는 텐핑 소문내기 활동으로, 링크를 통한 가입·신청 시 소정의 수수료를 받을 수 있습니다.</p>
+      <p class="note">시력교정 관련 내용은 개인 상태에 따라 다를 수 있으며, 자세한 조건과 대상은 링크에서 확인해 주세요.</p>
     </section>
 
     <section class="section" aria-labelledby="tool-title">
